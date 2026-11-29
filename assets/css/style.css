@@ -72,6 +72,7 @@ i{
 
 a:focus-visible,
 .btn:focus-visible,
+.lang-btn:focus-visible,
 .input-field:focus-visible,
 .form-control textarea:focus-visible{
     outline: 2px solid var(--amber);
@@ -272,6 +273,40 @@ nav.scrolled{
     font-size: 28px;
     cursor: pointer;
     color: var(--text);
+}
+.nav-actions{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.nav-lang{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+}
+.lang-btn{
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    color: var(--muted);
+    background: transparent;
+    border: 0;
+    border-radius: 7px;
+    padding: 6px 9px;
+    cursor: pointer;
+    transition: color .2s ease, background .2s ease;
+}
+.lang-btn:hover{
+    color: var(--text);
+}
+.lang-btn.active{
+    background: var(--amber);
+    color: #1A1206;
 }
 
 /* ----- HERO ----- */
@@ -998,6 +1033,12 @@ footer{
         display: flex;
         align-items: center;
         justify-content: center;
+        order: 2;
+        z-index: 100;
+    }
+    .nav-actions{
+        position: relative;
+        order: 1;
         z-index: 100;
     }
     .hero{

@@ -30,7 +30,7 @@ window.addEventListener("scroll", headerShadow);
 headerShadow();
 
 /* ----- TYPING EFFECT ----- */
-new Typed(".typedText",{
+window.typedInstance = new Typed(".typedText",{
   strings: ["Full Stack Developer", "Flutter Developer", "Backend Developer"],
   loop: true,
   typeSpeed: 90,
