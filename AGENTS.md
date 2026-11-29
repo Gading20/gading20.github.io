@@ -18,5 +18,5 @@ Static, single-page personal portfolio site for "Gading Ilhams". No build toolin
 - `main.js` relies on CDN globals `Typed` and `ScrollReveal` injected via `<script>` tags in `index.html` (typed.js and scrollreveal must load **before** `main.js`). Don't convert these to npm imports.
 - Icons come from the Unicons CDN stylesheet (`uil uil-*` classes) in `index.html`'s `<head>`.
 - Content is in English throughout (keep it that way when editing copy). The only Indonesian is the meta description (`lulusan D4 Universitas Harkat Negeri` in `index.html`) and the proper noun "Universitas Harkat Negeri" that appears in body copy.
-- "Download CV" buttons link (with `download` attr) to `cv/Gading_Ilham_Saputra_CV_EN.pdf`; update that path if the CV file is replaced. Contact form inputs don't submit anywhere.
+- "Download CV" buttons link (with `download` attr) to `cv/GADINGILHAMSAPUTRA.pdf`; update that path if the CV file is replaced. Contact form inputs don't submit anywhere.
 - Avoid changing the `:root` palette variables unless intentional — colors are reused throughout `style.css`.
